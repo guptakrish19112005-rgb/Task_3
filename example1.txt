@@ -1,0 +1,7 @@
+this is a story of lion
+
+name: jack
+
+forest: gir
+
+age: 23
