@@ -21,7 +21,7 @@ docs = text_splitter.split_documents(documents)
 # 2. Pass the api_key directly to OpenAIEmbeddings
 embeddings = OpenAIEmbeddings(api_key=api_key)
 
-client = MongoClient("mongodb+srv://krishoffwork2707_db_user:krish1234@cluster0.kt2eejh.mongodb.net/?appName=Cluster0")
+client = MongoClient("mongodb+srv://krishoffwork2707_db_user:125463@cluster0.kt2eejh.mongodb.net/?appName=Cluster0")
 
 db = client["LDRPRag"]
 collection = db["textDoc"]
